@@ -1,5 +1,5 @@
 Project: book-exercise
-Authors: Me, myself and I.
+Authors: Me, myself and I. And Yuliia.
 
 This project is part of the material for the book
 
